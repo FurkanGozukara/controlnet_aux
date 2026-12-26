@@ -1,3 +1,68 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# controlnet_aux: ControlNet Preprocessors as a Python Package
+
+**A pip package with the ControlNet annotators, so Python code can make pose, depth, edge and line maps from an image. The SECourses InstantID app installs it as a library.**
+
+<a href="https://www.patreon.com/posts/118469722"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet"></a>
+<a href="https://furkangozukara.com/apps/instantid-gradio-app-1-click-face-transfer-with-xinsir-controlnet/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet](https://www.patreon.com/posts/118469722)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [huggingface/controlnet_aux](https://github.com/huggingface/controlnet_aux)
+
+controlnet_aux packs the annotators of the ControlNet project into one Python package, maintained at Hugging Face. A few lines of code turn a photo into an OpenPose skeleton, a depth map, soft edges or line art for a ControlNet pipeline.
+
+The SECourses installers for InstantID and for Ostris AI-Toolkit install this package from PyPI, so you do not need this copy to run them. If you work in ComfyUI, the node pack comfyui_controlnet_aux does the same job there.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><img src="https://img.youtube.com/vi/h4-F5Jx-HQo/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 6: No Powerful GPU? Run ComfyUI in Google Colab"></a><br><a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><b>Generative AI Full Course - Lecture 6: No Powerful GPU? Run ComfyUI in Google Colab</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-6-stack-depth-pose-for-structural/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet](https://furkangozukara.com/apps/instantid-gradio-app-1-click-face-transfer-with-xinsir-controlnet/): InstantID Gradio app transfers a face from one photo into new SDXL images with Xinsir ControlNet; block swap lowers 1280x1280 runs to 8.25 GB VRAM.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ostris AI-Toolkit 1-Click Installers: LoRA Training on Windows & Cloud](https://www.patreon.com/posts/140089077)**: Ostris AI-Toolkit installs automatically on Windows, RunPod, SimplePod and Massed Compute and is now patched to train on custom single-file base models. ([guide](https://furkangozukara.com/apps/ostris-ai-toolkit-1-click-installers-lora-training-on-windows-cloud/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+
+## ❓ Questions and answers
+
+**How do I install controlnet_aux?**
+
+Run `pip install -U controlnet-aux`. The original README below lists the extra packages that DWPose needs.
+
+**Where is the InstantID app that uses it?**
+
+The installer is in the [InstantID post on Patreon](https://www.patreon.com/posts/118469722), for Windows, RunPod, Massed Compute and a free Kaggle notebook.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # ControlNet auxiliary models
 
 This is a PyPi installable package of [lllyasviel's ControlNet Annotators](https://github.com/lllyasviel/ControlNet/tree/main/annotator)
